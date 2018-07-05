@@ -1,5 +1,5 @@
 # Syntax parser
-
+## Mutation
 > How to create body for post ? Use an array!
 ```php
 $body = [
@@ -62,6 +62,7 @@ mutation {
 
 ```
 
+## Simple query
 ### And what about get?
 > Easy! You just change paramter in Parser constructor!
 
@@ -86,6 +87,34 @@ print($parser->render());
     key
     value
     language
+  }
+}
+
+```
+
+## Query with parameters
+> If you want to query something with parameters, something like token generation for example.
+
+```php
+$body = [
+    "cmd" => "jwt",
+    "key" => "appKey",
+    "params" => [
+        "appKey" => "some string",
+        "" => [
+            "body"
+        ]
+    ]
+];
+$parser = new \Relisoft\GraphQL\Parser\Parser(\Relisoft\GraphQL\Parser\Parser::UNIVERSAL_QUERY,$body);
+print($parser->render());
+```
+> And you will get
+
+```php
+{
+  jwt(appKey: "some string") {
+    body
   }
 }
 
