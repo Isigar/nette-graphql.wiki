@@ -1,4 +1,3 @@
-# Syntax parser
 ## Mutation
 > How to create body for post ? Use an array!
 ```php
