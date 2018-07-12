@@ -47,3 +47,16 @@ class Pubsub extends Request
 */
 public $graphql;
 ```
+
+### Methods
+> Every single class is extended from main request class so function is same.
+
+```php
+public function __construct($url,$authUrl = null, Session $session)
+```
+
+```php
+public function auth($parserType = Parser::UNIVERSAL_QUERY)
+public function call($query, $variables = [], $parserType)
+public function headers()
+```
