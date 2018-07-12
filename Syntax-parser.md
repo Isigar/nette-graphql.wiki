@@ -118,3 +118,36 @@ print($parser->render());
 }
 
 ```
+
+### Mutation with selection
+```
+$body = [
+    "cmd" => "emitPublicEventForAll",
+    "key" => "event",
+    "params" => [
+        "event" => [
+            "eventName" => "TRANSLATION",
+            "type" => "Changed",
+        ],
+        "selection" => [
+            "eventName",
+            "type"
+        ]
+    ]
+];
+$parser = new \Relisoft\GraphQL\Parser\Parser(\Relisoft\GraphQL\Parser\Parser::UNIVERSAL_SETTER_SELECTION,$body);
+```
+> Will return:
+```
+mutation {
+    emitPublicEventForAll(
+        event: {
+                eventName: TRANSLATION
+                type: Changed
+        }
+    ){
+             eventName
+             type
+    }
+}
+```
