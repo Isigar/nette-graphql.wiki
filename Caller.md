@@ -37,3 +37,13 @@ class Pubsub extends Request
 }
 ```
 > And that is just create class with namespace of lib and extend it with our main request class 👍 
+
+### Usage in presenter
+> Usage is still easy we will show us method with import annotation
+```
+/**
+* @var Pubsub
+* @inject
+*/
+public $graphql;
+```
