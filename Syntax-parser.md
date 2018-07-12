@@ -129,7 +129,7 @@ $body = [
             "eventName" => "TRANSLATION",
             "type" => "Changed",
         ],
-        "selection" => [
+        "" => [
             "eventName",
             "type"
         ]
