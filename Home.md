@@ -10,5 +10,5 @@ This project is here because i was forced to use GraphQL with PHP and so i did n
 [Authentification]()
 > Using of auth server 
 
-[Extend]()
+[Extend](https://github.com/Isigar/nette-graphql/wiki/Extend)
 > How to extend by your self
